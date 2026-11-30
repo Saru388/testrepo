@@ -12,8 +12,7 @@ from pathlib import Path
 
 my_email = "saruyogathrisha@gmail.com"
 #to_email = "thrisha388@gmail.com"
-password = ""
-
+password = MY_APP_PASSWORD
 
 bdayfile = pd.read_csv('birthdays.csv')
 
